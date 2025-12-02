@@ -1,6 +1,6 @@
 ---
 description: 
-globs: *.astro
+globs: *.astro,src/pages/*
 alwaysApply: false
 ---
 ### Guidelines for Astro
